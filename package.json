@@ -1,0 +1,23 @@
+{
+  "name": "franckbotds",
+  "version": "1.0.0",
+  "description": "My first discord bot",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JustFr4nck/FranckBotDs.git"
+  },
+  "author": "Franck",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JustFr4nck/FranckBotDs/issues"
+  },
+  "homepage": "https://github.com/JustFr4nck/FranckBotDs#readme",
+  "dependencies": {
+    "discord.js": "^14.24.0",
+    "dotenv": "^17.2.3"
+  }
+}
